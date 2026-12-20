@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schlüsselmoment – Spielanleitung</title>
+  <link rel="stylesheet" href="regelwerk.css">
+  <script defer src="seiten.js"></script>
+  <script defer src="regelwerk.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <h1>Schlüsselmoment</h1>
+        <span>Spielanleitung</span>
+      </div>
+      <label class="chapter">
+        <span>Kapitel</span>
+        <select id="chapter" aria-label="Kapitel auswählen"></select>
+      </label>
+      <div class="tools">
+        <button id="layout" type="button" class="secondary" title="Seitenansicht wechseln">Einzelseite</button>
+        <div class="zoom" aria-label="Vergrößerung">
+          <button id="smaller" type="button" aria-label="Verkleinern" title="Verkleinern">−</button>
+          <button id="resetZoom" type="button" aria-label="Auf Fenstergröße zurücksetzen" title="Auf Fenstergröße zurücksetzen">100 %</button>
+          <button id="larger" type="button" aria-label="Vergrößern" title="Vergrößern">+</button>
+        </div>
+        <a class="secondary pdf" href="Schluesselmoment_Spielanleitung_Digital.pdf" target="_blank" rel="noopener" title="Originalanleitung als PDF öffnen">PDF öffnen</a>
+        <button id="close" type="button" class="close" title="Zurück zum Spiel" hidden>× <span>Schließen</span></button>
+      </div>
+    </header>
+    <main id="viewer" class="viewer" aria-label="Blätterbare Spielanleitung" tabindex="0">
+      <div id="book" class="book"></div>
+      <noscript>Zum Durchblättern der Anleitung muss JavaScript aktiviert sein. <a href="Schluesselmoment_Spielanleitung_Digital.pdf">PDF öffnen</a></noscript>
+    </main>
+    <footer class="navigation">
+      <button id="previous" type="button" class="nav-button"><span class="arrow" aria-hidden="true">‹</span> Zurück</button>
+      <div class="page-status">
+        <span id="pageStatus" aria-live="polite"></span>
+        <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+      </div>
+      <button id="next" type="button" class="nav-button primary">Weiter <span class="arrow" aria-hidden="true">›</span></button>
+    </footer>
+  </div>
+</body>
+</html>
